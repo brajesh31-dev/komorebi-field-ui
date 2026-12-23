@@ -1,0 +1,4 @@
+# Bloom Letters (phenology calendar)
+A character-led illustrated seasonal field journal. Calendar navigation handles real month lengths, including leap years. Select a date, pin a plant name and visible stage (bud/bloom/fruit), and remove or filter observations. The calendar marks, monthly tally and naturalist’s speech reflect actual records, not simulated animation. Starts with three clearly illustrative sample entries from March and April 2026. Data is in-memory only and resets when reloaded; avoid entering sensitive information.
+
+Open the HTML from a local static server. Package name reserved (not yet published on npm); use `npm pack ./phenology-calendar` from the collection root. Tab through the controls and press Enter or Space on calendar dates. Reduced motion disables bloom animations. Original generated anime WebP: `assets/season-keeper.webp`. The bubbling `komorebi-phenology-change` event contains a copied record list and the selected date.
