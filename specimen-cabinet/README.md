@@ -1,0 +1,4 @@
+# Leaf Archive (specimen cabinet)
+A character-led woodland manga herbarium cabinet with actual local specimen records. Open a labelled drawer to see its selected record; search names, filter family and filing status, sort alphabetically or newest first, add and remove local entries. The illustrative leaf on the detail card is decorative, not a species identification. Family names are user-entered labels, with example entries included. Data is in-memory for the current session and resets when reloaded.
+
+Serve the standalone HTML or install a local archive made with `npm pack ./specimen-cabinet` from the project root. Package name reserved, no npm publishing. No external dependencies or telemetry. Native form controls and drawers are keyboard accessible; reduced motion disables drawer transitions. The original WebP is `assets/specimen-curator.webp`. The bubbling `komorebi-specimen-change` event provides copied records and the selected record.
