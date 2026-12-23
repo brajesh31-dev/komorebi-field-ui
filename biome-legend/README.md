@@ -1,0 +1,4 @@
+# Map Layers (biome legend)
+A character-led original woodland anime cartographer and a fold-out SVG model map. Edit three independent legend names, toggle each tracing sheet, and adjust opacity in five-percent increments. The SVG geometry and legend respond to the actual controls. Zero opacity is counted as invisible; a hidden layer preserves its name and opacity. Reset restores the original state. Map regions are fictional, not a real ecological or geographic survey.
+
+Serve standalone or use `npm pack ./biome-legend` for a local archive. Reserved package name; no npm publishing. Original generated WebP `assets/woodland-cartographer.webp`, native SVG overlay, no external dependencies, network or telemetry. Keyboard controls and reduced-motion supported. The bubbling `komorebi-biome-change` event provides a copied layer configuration.
