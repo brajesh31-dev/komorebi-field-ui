@@ -1,0 +1,4 @@
+# Season Window (canopy comparator)
+Two matching original woodland manga scenes show the same ranger, split tree, stream and footbridge under a leafy summer canopy and a more open autumn canopy. Drag the divider directly across the picture or use the native keyboard-accessible range. Show left, show right, center, and swap seasons are reversible controls with accurate textual reveal values. The pictures remain registered at full size. The reveal values indicate image width, not measured canopy percentage. These are fictional illustrated seasonal scenes, not real monitoring photographs.
+
+Serve standalone or install the local archive produced by `npm pack ./canopy-comparator`. Package name reserved, not published to npm. Two original generated WebPs are in `assets/`. No dependencies, network or telemetry. The bubbling `komorebi-canopy-change` event contains left/right season names and exact reveal percentages.
