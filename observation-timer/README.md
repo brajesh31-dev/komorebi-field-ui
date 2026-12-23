@@ -1,0 +1,4 @@
+# Quiet Watch (observation timer)
+A hand-illustrated woodland birdwatcher and a physical pocket-watch timer. Set a 1–3600 second interval or select a preset; start, pause, resume and reset. The countdown uses a monotonic elapsed-time deadline, not a decrement-per-frame estimate, so browser timer throttling does not accumulate drift. The dial and progress arc follow the actual interval. A gentle locally synthesized sound is optional and off by default. The page must stay open and is not an alarm service.
+
+Serve standalone or install `npm pack ./observation-timer` locally. Package name reserved, not published on npm. Original WebP: `assets/quiet-birdwatcher.webp`. No external audio files, dependencies or network requests. Keyboard and reduced-motion supported. The bubbling `komorebi-timer-change` event reports state, configured duration and remaining milliseconds on state changes.
