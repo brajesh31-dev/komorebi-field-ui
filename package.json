@@ -1,0 +1,38 @@
+{
+  "name": "@brajesh31-dev/komorebi-field-ui",
+  "version": "0.1.0",
+  "description": "Twelve functional woodland manga field-journal controls and original illustrations.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "art",
+    "quadrat-sampler",
+    "phenology-calendar",
+    "trail-gradient",
+    "specimen-cabinet",
+    "rainfall-collector",
+    "canopy-comparator",
+    "observation-timer",
+    "biome-legend",
+    "sample-dilution",
+    "evidence-checklist",
+    "packing-matrix",
+    "observation-export"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/komorebi-field-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "manga",
+    "woodland",
+    "ui",
+    "field-journal"
+  ]
+}
