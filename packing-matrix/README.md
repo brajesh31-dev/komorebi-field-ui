@@ -1,0 +1,4 @@
+# Trail Pack (expedition packing matrix)
+An illustrated woodland anime expedition organizer and tactile canvas rucksack. Example gear checkboxes and editable nonnegative whole-gram weights compute packed weight, packed count and allowance remaining against an editable budget. An over-budget state is shown without silently changing what is packed. Invalid values retain the last valid calculation, and reset restores the original example. This is a local planning aid, not hiking safety guidance or a recommendation for what to carry.
+
+Serve standalone or pack locally using `npm pack ./packing-matrix`. Package name reserved (not published to npm). Original generated WebP: `assets/expedition-organizer.webp`. Native keyboard/touch controls, reduced motion, no dependencies or network. The bubbling `komorebi-packing-change` event includes copied items, budget, totalWeight, signed remaining and packedCount.
