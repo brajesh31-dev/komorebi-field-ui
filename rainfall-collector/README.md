@@ -1,0 +1,4 @@
+# Rainkeeper
+An anime woodland weather observer and tactile glass-tube rainfall comparison. Enter measured monthly rainfall from 0 to 5,000 mm (one decimal place), including zero; empty inputs remain unmeasured. The common tube scale updates to include the largest reading. Total and mean use recorded months only, and ties are shown for the wettest measured month. Sample readings are illustrative and can be reset or cleared. Data is in-memory, not real weather data.
+
+Serve the standalone HTML or use `npm pack ./rainfall-collector` to install a local archive. Reserved package, not published to npm. Original generated WebP: `assets/rain-observer.webp`. Keyboard entry, textual values and reduced motion supported. The bubbling `komorebi-rainfall-change` event includes a copied monthly array, count, total and mean; unavailable totals and means are null.
