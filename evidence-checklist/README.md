@@ -1,0 +1,4 @@
+# Clue Folio (observation evidence checklist)
+An original illustrated anime leaf investigator and six reversible notebook evidence marks. Check only the evidence actually gathered. The tally and rounded completion percentage reflect exactly how many of the six evidence items are marked. Undo and clear restore real prior states. Completeness is emphatically not species identification confidence, safety or edibility. Do not handle or consume an unknown plant based on the checklist.
+
+Serve standalone or pack using `npm pack ./evidence-checklist` for offline installation. Package name reserved, no npm publication. Original generated WebP: `assets/leaf-investigator.webp`. Native accessible checkboxes, keyboard, touch and reduced-motion support. No personal information, network or dependencies. The bubbling `komorebi-evidence-change` event provides marked labels, count, total and completion percentage.
