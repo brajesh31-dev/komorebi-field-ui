@@ -1,0 +1,4 @@
+# Ridge Lines (trail gradient)
+An expressive original anime mountain surveyor and a fold-out elevation profile. Five editable waypoint heights in whole metres (0–2,000) are separated by 500 m horizontal distance. Total ascent sums each positive difference; descent sums the absolute negative differences. Each signed gradient is change in elevation divided by 500 × 100. Invalid edits retain the last valid chart; the reset restores the sample sketch. The graph uses vertical exaggeration and is an illustrative planning calculation, not real trail guidance.
+
+Serve the standalone HTML or pack locally with `npm pack ./trail-gradient` from the collection root; the reserved package is not published to npm. No network requests, runtime dependencies or telemetry. Input fields support keyboard and touch, and all data is also available as text and in `komorebi-gradient-change` event details. Original WebP: `assets/ridge-surveyor.webp`. Reduced motion disables transitions.
