@@ -1,0 +1,218 @@
+{
+  "version": "0.1.0",
+  "reviewedSourceCommit": "0092dc2aee8aa7386d7e6dc8d887b6467b69d109",
+  "controls": [
+    {
+      "slug": "quadrat-sampler",
+      "name": "Clover Count",
+      "description": "Clover Count, an illustrated anime woodland quadrat sampling component.",
+      "files": [
+        {
+          "path": "quadrat-sampler/quadrat-sampler.js",
+          "sha256": "53689584f2436e50a79b431851f2539a7c052e68592d1914b455a327b1619b2b"
+        },
+        {
+          "path": "quadrat-sampler/quadrat-sampler.css",
+          "sha256": "30958174cfb5973cccfb40fdfdb73484d7901e935afc4e6178e451894c92675c"
+        },
+        {
+          "path": "types/quadrat-sampler.d.ts",
+          "sha256": "26f9b128f271e87978ae8452e9a79e65bb2c4fc952d449b1a1a2417a8a250da6"
+        }
+      ]
+    },
+    {
+      "slug": "phenology-calendar",
+      "name": "Bloom Letters",
+      "description": "Bloom Letters, an illustrated anime seasonal field calendar.",
+      "files": [
+        {
+          "path": "phenology-calendar/phenology-calendar.js",
+          "sha256": "72fa05364d7c98fa2af6335e819b9f705be2dd240c31a86f97f03e8c663fe350"
+        },
+        {
+          "path": "phenology-calendar/phenology-calendar.css",
+          "sha256": "00b97e249d2acd5cbf7bb7d74ad21a3305960063a86c98b26733913e4b6c9493"
+        },
+        {
+          "path": "types/phenology-calendar.d.ts",
+          "sha256": "4538438e80f7bf9211c8e97ddb3cac0ce661641e9083bb09bba90fb1cb9f6dcc"
+        }
+      ]
+    },
+    {
+      "slug": "trail-gradient",
+      "name": "Ridge Lines",
+      "description": "Ridge Lines, an illustrated anime trail elevation and gradient planner.",
+      "files": [
+        {
+          "path": "trail-gradient/trail-gradient.js",
+          "sha256": "70dd79ccc117b13ee3a0846b5cd9f1df8862cf32370160863c8aa34a1703fbaf"
+        },
+        {
+          "path": "trail-gradient/trail-gradient.css",
+          "sha256": "baf7fb5a60c994448952eea957cff00e6e58ff9d03fd8aa1a56746440325a27f"
+        },
+        {
+          "path": "types/trail-gradient.d.ts",
+          "sha256": "d528c2cf75fa58b5a54448b4105892c16a1afa80e7d991fc0d05659d3190cc1a"
+        }
+      ]
+    },
+    {
+      "slug": "specimen-cabinet",
+      "name": "Leaf Archive",
+      "description": "Leaf Archive, an illustrated anime specimen cabinet and local catalogue.",
+      "files": [
+        {
+          "path": "specimen-cabinet/specimen-cabinet.js",
+          "sha256": "b1b1e1037def04eb094e2f874df5b32f062bf6655954c5083d40bcf8f8242e0c"
+        },
+        {
+          "path": "specimen-cabinet/specimen-cabinet.css",
+          "sha256": "584d0433ed50d177cff67d1f984f523901c9fa7b217b12b736517f82d5e39319"
+        },
+        {
+          "path": "types/specimen-cabinet.d.ts",
+          "sha256": "4345592422fc0b0f242689e545f3efbe429ba56a2c0bf02cd83df7a41d91f6f9"
+        }
+      ]
+    },
+    {
+      "slug": "rainfall-collector",
+      "name": "Rainkeeper",
+      "description": "Rainkeeper, a woodland anime rainfall observation component.",
+      "files": [
+        {
+          "path": "rainfall-collector/rainfall-collector.js",
+          "sha256": "04c3aea1fd68871bcfad7cfa1adfa702a58de56b0bb83c6d589be267106bb3e7"
+        },
+        {
+          "path": "rainfall-collector/rainfall-collector.css",
+          "sha256": "5415a3438063e302ccf92fe1bff7c8c352ffaada94a90be7fb92d56c9ffb23d4"
+        },
+        {
+          "path": "types/rainfall-collector.d.ts",
+          "sha256": "0a273200b9b1c236ce075e84581973b335c3fc565dc1445d71fc127789051cc4"
+        }
+      ]
+    },
+    {
+      "slug": "observation-timer",
+      "name": "Quiet Watch",
+      "description": "Quiet Watch, an illustrated anime field-observation countdown.",
+      "files": [
+        {
+          "path": "observation-timer/observation-timer.js",
+          "sha256": "5c7235a322bff6a9f12b4afe9b133aa52b2d3cf4243ad8914f5f0e00756b1bf8"
+        },
+        {
+          "path": "observation-timer/observation-timer.css",
+          "sha256": "ab9e1daf54772d5a9b79bbf0d1d63874c69f29dcb4b3fbcf161ac0bd60f45df5"
+        },
+        {
+          "path": "types/observation-timer.d.ts",
+          "sha256": "8fec7e33ecf96274903b32b291a48a98208da975265cba6ad26584ea5037ed47"
+        }
+      ]
+    },
+    {
+      "slug": "biome-legend",
+      "name": "Map Layers",
+      "description": "Map Layers, an illustrated anime SVG biome legend editor.",
+      "files": [
+        {
+          "path": "biome-legend/biome-legend.js",
+          "sha256": "65c0f8ec420e701fd9d9a635beaa5c551254b7623b9612300a0c4fff0761c817"
+        },
+        {
+          "path": "biome-legend/biome-legend.css",
+          "sha256": "6227c9a4f95abe368b031cd0cecdc6a8122503aa6b48288340887d664302e966"
+        },
+        {
+          "path": "types/biome-legend.d.ts",
+          "sha256": "b0bf2a76c8e29707ca36f29286f06527505f8dc68a0bc75c18c6f5ea75115d34"
+        }
+      ]
+    },
+    {
+      "slug": "sample-dilution",
+      "name": "Berry Wash",
+      "description": "Berry Wash, a woodland anime coloured-water mixture illustration.",
+      "files": [
+        {
+          "path": "sample-dilution/sample-dilution.js",
+          "sha256": "462162cac5c92feac0484cd3a731b105b04ed0c14ba39469b9b7c8ea4050da3c"
+        },
+        {
+          "path": "sample-dilution/sample-dilution.css",
+          "sha256": "aee414485d78cb348448e2816476b73163bc2a6646757482544389d426b3e8ac"
+        },
+        {
+          "path": "types/sample-dilution.d.ts",
+          "sha256": "4c43c163d0eaa6f3e39de7229c9649c9657f372cca1631f4221060d64ac485f8"
+        }
+      ]
+    },
+    {
+      "slug": "evidence-checklist",
+      "name": "Clue Folio",
+      "description": "Clue Folio, an illustrated anime observation evidence checklist.",
+      "files": [
+        {
+          "path": "evidence-checklist/evidence-checklist.js",
+          "sha256": "b50ee04bb703e19638cf77404a293ae46eb92364155ba005965440238ef58385"
+        },
+        {
+          "path": "evidence-checklist/evidence-checklist.css",
+          "sha256": "3d52c7ed073bdcfabd37302596b48076ae9739b0476f37ae4e745afce163d371"
+        },
+        {
+          "path": "types/evidence-checklist.d.ts",
+          "sha256": "e688d3e198e7bc4a4743fd44c1e927f3b809cbb86ceb3089d5439d5a9b7d0f8d"
+        }
+      ]
+    },
+    {
+      "slug": "packing-matrix",
+      "name": "Trail Pack",
+      "description": "Trail Pack, an illustrated anime equipment weight matrix.",
+      "files": [
+        {
+          "path": "packing-matrix/packing-matrix.js",
+          "sha256": "5cad6b8ccbcfbb5e2ecd2dbc859f75940758472ca85c465719e08b816da320b2"
+        },
+        {
+          "path": "packing-matrix/packing-matrix.css",
+          "sha256": "e019cee82a452b74c732b89ee615b359b95bdea69b2222f1fd230670463ee5be"
+        },
+        {
+          "path": "types/packing-matrix.d.ts",
+          "sha256": "b572fd942d71e39bd11b6f06fa2e44d0e8cdb3cf2fc5c8d79ed8f1773f996fc0"
+        }
+      ]
+    },
+    {
+      "slug": "observation-export",
+      "name": "Field Letters",
+      "description": "Field Letters, an anime observation notebook with actual CSV export.",
+      "files": [
+        {
+          "path": "observation-export/observation-export.js",
+          "sha256": "871740196e9fc0212b5adfb0e646759211e88b571c704878e952fd0339278567"
+        },
+        {
+          "path": "observation-export/observation-export.css",
+          "sha256": "eddb1196fdb93b1c61fc1862abaf5c9838131c8f40c3225393b0c358ef076052"
+        },
+        {
+          "path": "types/observation-export.d.ts",
+          "sha256": "46484f92aeee91c3aec5f6ae5ec8c9017a9d6a0d3b7d71fa985048b429e5b8ad"
+        }
+      ]
+    }
+  ],
+  "held": {
+    "canopy-comparator": "Runtime uses fixed seasonal original WebP paths; code-only archive would require illustration redistribution or a separately requested architecture change."
+  }
+}
