@@ -1,0 +1,56 @@
+{
+  "slug": "canopy-comparator",
+  "event": "komorebi-canopy-change",
+  "targetId": "canopy",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "left": "Summer",
+    "right": "Autumn",
+    "leftReveal": 50,
+    "rightReveal": 50
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "#left-only",
+      "expect": {
+        "left": "Summer",
+        "right": "Autumn",
+        "leftReveal": 100,
+        "rightReveal": 0
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#swap",
+      "expect": {
+        "left": "Autumn",
+        "right": "Summer",
+        "leftReveal": 100,
+        "rightReveal": 0
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#right-only",
+      "expect": {
+        "left": "Autumn",
+        "right": "Summer",
+        "leftReveal": 0,
+        "rightReveal": 100
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "left": "Autumn",
+        "right": "Summer",
+        "leftReveal": 50,
+        "rightReveal": 50
+      }
+    }
+  ]
+}
