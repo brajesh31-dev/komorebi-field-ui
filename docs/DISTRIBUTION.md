@@ -10,10 +10,10 @@ The existing controls enhance specific light-DOM roots with native form elements
 
 | Channel | Scope | Count |
 |---|---|---:|
-| GitHub Packages code-only previews | @brajesh31-dev | 12 |
+| GitHub Packages (12 public code-only previews verified) | @brajesh31-dev | 12 |
 | npm personal (stage-ready only) | @brajesh31 | 12 |
 | npm organization (stage-ready only) | @brajesh31-dev | 12 |
-| Named umbrella and component GitHub prereleases | repository | 12 |
+| Named umbrella and component GitHub prereleases (verified) | repository | 12 |
 
 Version 0.1.0 is a preview. The umbrella includes eleven component subpaths and stylesheet exports; each individual package includes its exact runtime/style/type files. No dependencies are added. Install only after that version is actually verified available in the intended registry. Public npm and GitHub Packages are distinct even when using the same organization scope. No real public npm staging or publication is asserted. The source-only [Canopy Comparator](../canopy-comparator/README.md) is excluded from the code-only archive.
 
