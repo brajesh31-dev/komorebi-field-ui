@@ -1,0 +1,195 @@
+{
+  "slug": "packing-matrix",
+  "event": "komorebi-packing-change",
+  "targetId": "pack",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "items": [
+      {
+        "name": "Water bottle",
+        "weight": 700,
+        "packed": true
+      },
+      {
+        "name": "Rain cape",
+        "weight": 260,
+        "packed": true
+      },
+      {
+        "name": "Field notebook",
+        "weight": 180,
+        "packed": true
+      },
+      {
+        "name": "Binoculars",
+        "weight": 520,
+        "packed": false
+      },
+      {
+        "name": "Lunch pouch",
+        "weight": 430,
+        "packed": false
+      },
+      {
+        "name": "Map",
+        "weight": 55,
+        "packed": true
+      },
+      {
+        "name": "Camera",
+        "weight": 640,
+        "packed": false
+      }
+    ],
+    "budget": 3000,
+    "totalWeight": 1195,
+    "remaining": 1805,
+    "packedCount": 4
+  },
+  "steps": [
+    {
+      "action": "check",
+      "selector": "input[aria-label=\"Pack Binoculars\"]",
+      "expect": {
+        "items": [
+          {
+            "name": "Water bottle",
+            "weight": 700,
+            "packed": true
+          },
+          {
+            "name": "Rain cape",
+            "weight": 260,
+            "packed": true
+          },
+          {
+            "name": "Field notebook",
+            "weight": 180,
+            "packed": true
+          },
+          {
+            "name": "Binoculars",
+            "weight": 520,
+            "packed": true
+          },
+          {
+            "name": "Lunch pouch",
+            "weight": 430,
+            "packed": false
+          },
+          {
+            "name": "Map",
+            "weight": 55,
+            "packed": true
+          },
+          {
+            "name": "Camera",
+            "weight": 640,
+            "packed": false
+          }
+        ],
+        "budget": 3000,
+        "totalWeight": 1715,
+        "remaining": 1285,
+        "packedCount": 5
+      }
+    },
+    {
+      "action": "fill",
+      "selector": "#budget",
+      "expect": {
+        "items": [
+          {
+            "name": "Water bottle",
+            "weight": 700,
+            "packed": true
+          },
+          {
+            "name": "Rain cape",
+            "weight": 260,
+            "packed": true
+          },
+          {
+            "name": "Field notebook",
+            "weight": 180,
+            "packed": true
+          },
+          {
+            "name": "Binoculars",
+            "weight": 520,
+            "packed": true
+          },
+          {
+            "name": "Lunch pouch",
+            "weight": 430,
+            "packed": false
+          },
+          {
+            "name": "Map",
+            "weight": 55,
+            "packed": true
+          },
+          {
+            "name": "Camera",
+            "weight": 640,
+            "packed": false
+          }
+        ],
+        "budget": 1000,
+        "totalWeight": 1715,
+        "remaining": -715,
+        "packedCount": 5
+      },
+      "value": "1000"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "items": [
+          {
+            "name": "Water bottle",
+            "weight": 700,
+            "packed": true
+          },
+          {
+            "name": "Rain cape",
+            "weight": 260,
+            "packed": true
+          },
+          {
+            "name": "Field notebook",
+            "weight": 180,
+            "packed": true
+          },
+          {
+            "name": "Binoculars",
+            "weight": 520,
+            "packed": false
+          },
+          {
+            "name": "Lunch pouch",
+            "weight": 430,
+            "packed": false
+          },
+          {
+            "name": "Map",
+            "weight": 55,
+            "packed": true
+          },
+          {
+            "name": "Camera",
+            "weight": 640,
+            "packed": false
+          }
+        ],
+        "budget": 3000,
+        "totalWeight": 1195,
+        "remaining": 1805,
+        "packedCount": 4
+      }
+    }
+  ]
+}
