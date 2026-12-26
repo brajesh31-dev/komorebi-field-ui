@@ -1,0 +1,73 @@
+{
+  "slug": "trail-gradient",
+  "event": "komorebi-gradient-change",
+  "targetId": "ridge",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "elevations": [
+      180,
+      290,
+      240,
+      410,
+      320
+    ],
+    "ascent": 280,
+    "descent": 140,
+    "grades": [
+      22.0,
+      -10.0,
+      34.0,
+      -18.0
+    ],
+    "distanceMetres": 2000
+  },
+  "steps": [
+    {
+      "action": "fill",
+      "selector": "#elev-1",
+      "expect": {
+        "elevations": [
+          180,
+          180,
+          240,
+          410,
+          320
+        ],
+        "ascent": 230,
+        "descent": 90,
+        "grades": [
+          0.0,
+          12.0,
+          34.0,
+          -18.0
+        ],
+        "distanceMetres": 2000
+      },
+      "value": "180"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "elevations": [
+          180,
+          290,
+          240,
+          410,
+          320
+        ],
+        "ascent": 280,
+        "descent": 140,
+        "grades": [
+          22.0,
+          -10.0,
+          34.0,
+          -18.0
+        ],
+        "distanceMetres": 2000
+      }
+    }
+  ]
+}
