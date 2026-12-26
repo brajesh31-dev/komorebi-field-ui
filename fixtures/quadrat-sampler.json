@@ -1,0 +1,59 @@
+{
+  "slug": "quadrat-sampler",
+  "event": "komorebi-cover-change",
+  "targetId": "quadrat",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "count": 0,
+    "percentage": 0,
+    "marked": []
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Square B2\"]",
+      "expect": {
+        "count": 1,
+        "percentage": 4,
+        "marked": [
+          6
+        ]
+      }
+    },
+    {
+      "action": "press",
+      "selector": "button[aria-label=\"Square A1\"]",
+      "expect": {
+        "count": 2,
+        "percentage": 8,
+        "marked": [
+          0,
+          6
+        ]
+      },
+      "value": "Space"
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": {
+        "count": 1,
+        "percentage": 4,
+        "marked": [
+          6
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#clear",
+      "expect": {
+        "count": 0,
+        "percentage": 0,
+        "marked": []
+      }
+    }
+  ]
+}
