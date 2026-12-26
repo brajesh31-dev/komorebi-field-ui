@@ -125,3 +125,7 @@ Original MIT code notice remains [LICENSE](LICENSE). Generated scene assets are 
 - [CONTRIBUTING](CONTRIBUTING.md) — meaningful existing-source improvements and one real path per commit.
 - [SUPPORT](SUPPORT.md) and [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) — reproducible reports and respectful review.
 - [CHANGELOG](CHANGELOG.md), [governance](docs/governance.md), [release planning](docs/release-planning.md) — honest evidence, retained 12-control scope, source vs live vs release.
+
+## Reviewed code-only release boundary
+
+The eleven reviewed original-code controls plus the umbrella are prepared for GitHub-only preview distribution, with exact JavaScript, CSS and event detail type declarations. Canopy Comparator remains source-gallery-only because its illustrated state machine depends on fixed seasonal artwork. All twelve original demos remain available and all artwork stays in source, not new registry archives. The code-only workflows verify source and installed events and preserve scoped archives without public npm submission. [Distribution and precise install coordinates](docs/DISTRIBUTION.md).
