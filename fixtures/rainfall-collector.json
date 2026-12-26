@@ -1,0 +1,99 @@
+{
+  "slug": "rainfall-collector",
+  "event": "komorebi-rainfall-change",
+  "targetId": "rain",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "readings": [
+      42,
+      35,
+      61,
+      84,
+      115,
+      142,
+      139,
+      98,
+      55,
+      73,
+      67,
+      null
+    ],
+    "recordedCount": 11,
+    "total": 911,
+    "mean": 82.8
+  },
+  "steps": [
+    {
+      "action": "fill",
+      "selector": "#rain-11",
+      "expect": {
+        "readings": [
+          42,
+          35,
+          61,
+          84,
+          115,
+          142,
+          139,
+          98,
+          55,
+          73,
+          67,
+          0
+        ],
+        "recordedCount": 12,
+        "total": 911,
+        "mean": 75.9
+      },
+      "value": "0"
+    },
+    {
+      "action": "click",
+      "selector": "#clear",
+      "expect": {
+        "readings": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "recordedCount": 0,
+        "total": null,
+        "mean": null
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "readings": [
+          42,
+          35,
+          61,
+          84,
+          115,
+          142,
+          139,
+          98,
+          55,
+          73,
+          67,
+          null
+        ],
+        "recordedCount": 11,
+        "total": 911,
+        "mean": 82.8
+      }
+    }
+  ]
+}
