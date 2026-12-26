@@ -1,0 +1,9 @@
+# Contributing to Komorebi Field
+
+The existing twelve chapters express actual fictional local data interactions through original woodland field-journal scenes. Current maintenance enhances existing documentation, governance, verification and repository quality only. Preserve runtime, visual design, artwork, original titles and actual input contracts. Do not create new repos/components or filler.
+
+Begin by reading affected standalone README/source, [design](DESIGN.md), [architecture](docs/architecture.md), [integration](docs/integration.md), [testing](docs/testing.md). Identify actual state/data model and expected change, keep native semantics, invalid/reversal/reset, focus, reduced motion and local boundaries. Do not assume a single shared custom-element API. Preserve MIT notices and existing original art; no protected third-party illustrations/audio, no generation or playback in this maintenance.
+
+Validate with actual 13 browser test scripts and existing local source archive checks where relevant. Use fictional records, keyboard/pointer, normal/reduced-motion, 930/390/320 widths. Existing timer cue now tested silently. For docs-only change verify source paths, relative links, accurate counts and claims. Record failed/skipped checks honestly, not a passing assertion.
+
+Main integration, one meaningful changed file per commit, subject to actual protections and review. No artificial issues/PRs, empty activity, unrelated edits, disabled tests or bypass. Verify diff and remote readback. Preserve current 12-control count. Code-only distribution is separately reviewed for eleven candidates, Canopy Comparator held source-only; exclude artwork/media and defer npm submission. For report/participation see [support](SUPPORT.md), [conduct](CODE_OF_CONDUCT.md), [security](SECURITY.md).
