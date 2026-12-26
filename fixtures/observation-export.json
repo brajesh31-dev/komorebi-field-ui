@@ -1,0 +1,78 @@
+{
+  "slug": "observation-export",
+  "event": "komorebi-observation-change",
+  "targetId": "letters",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "count": 0,
+    "records": []
+  },
+  "steps": [
+    {
+      "action": "fill",
+      "selector": "#time",
+      "expect": null,
+      "value": "2026-03-12T09:30"
+    },
+    {
+      "action": "fill",
+      "selector": "#subject",
+      "expect": null,
+      "value": "Bird calls"
+    },
+    {
+      "action": "fill",
+      "selector": "#place",
+      "expect": null,
+      "value": "Woodland clearing"
+    },
+    {
+      "action": "fill",
+      "selector": "#notes",
+      "expect": null,
+      "value": "Three distinct calls."
+    },
+    {
+      "action": "click",
+      "selector": "#form button[type=submit]",
+      "expect": {
+        "count": 1,
+        "records": [
+          {
+            "id": 1,
+            "time": "2026-03-12T09:30",
+            "subject": "Bird calls",
+            "place": "Woodland clearing",
+            "notes": "Three distinct calls."
+          }
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Remove note Bird calls (#1)\"]",
+      "expect": {
+        "count": 0,
+        "records": []
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": {
+        "count": 1,
+        "records": [
+          {
+            "id": 1,
+            "time": "2026-03-12T09:30",
+            "subject": "Bird calls",
+            "place": "Woodland clearing",
+            "notes": "Three distinct calls."
+          }
+        ]
+      }
+    }
+  ]
+}
