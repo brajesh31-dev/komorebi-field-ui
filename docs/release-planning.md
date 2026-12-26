@@ -14,3 +14,7 @@ Eligible original-code review candidates: Quadrat Sampler, Phenology Calendar, T
 4. Verify actual authorized release, checksums and downloadable code-only assets before claiming publication. Planned package names are not availability. No public npm staging/submission.
 
 No release workflow or package manifest mutation is authorized by documentation alone. Preserve source/art unchanged and report exact observed results. See [testing](testing.md), [governance](governance.md), [license](../LICENSE).
+
+## Verified preview outcome
+
+Twelve public GitHub Packages and named v0.1.0 prereleases were verified on exact source f45dbafc3d597536571fd5149d6bd2ce21dbab76. All 13 manual publish jobs and 36 attachment digests passed. 24 npm-scope archives remain staging-ready only. Canopy Comparator stays source-gallery-only due to its original fixed seasonal art paths. [Distribution](DISTRIBUTION.md) · [Durable inventory](STAGING-INVENTORY.md).
