@@ -1,0 +1,123 @@
+{
+  "slug": "biome-legend",
+  "event": "komorebi-biome-change",
+  "targetId": "biome",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "layers": [
+      {
+        "id": "forest",
+        "name": "Woodland",
+        "opacity": 85,
+        "show": true,
+        "color": "#86a16c"
+      },
+      {
+        "id": "meadow",
+        "name": "Meadow",
+        "opacity": 70,
+        "show": true,
+        "color": "#d9b86b"
+      },
+      {
+        "id": "water",
+        "name": "Stream and pond",
+        "opacity": 100,
+        "show": true,
+        "color": "#76a6ac"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "action": "uncheck",
+      "selector": "input[aria-label=\"Show forest layer\"]",
+      "expect": {
+        "layers": [
+          {
+            "id": "forest",
+            "name": "Woodland",
+            "opacity": 85,
+            "show": false,
+            "color": "#86a16c"
+          },
+          {
+            "id": "meadow",
+            "name": "Meadow",
+            "opacity": 70,
+            "show": true,
+            "color": "#d9b86b"
+          },
+          {
+            "id": "water",
+            "name": "Stream and pond",
+            "opacity": 100,
+            "show": true,
+            "color": "#76a6ac"
+          }
+        ]
+      }
+    },
+    {
+      "action": "press",
+      "selector": "input[aria-label=\"meadow opacity\"]",
+      "expect": {
+        "layers": [
+          {
+            "id": "forest",
+            "name": "Woodland",
+            "opacity": 85,
+            "show": false,
+            "color": "#86a16c"
+          },
+          {
+            "id": "meadow",
+            "name": "Meadow",
+            "opacity": 0,
+            "show": true,
+            "color": "#d9b86b"
+          },
+          {
+            "id": "water",
+            "name": "Stream and pond",
+            "opacity": 100,
+            "show": true,
+            "color": "#76a6ac"
+          }
+        ]
+      },
+      "value": "Home"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "layers": [
+          {
+            "id": "forest",
+            "name": "Woodland",
+            "opacity": 85,
+            "show": true,
+            "color": "#86a16c"
+          },
+          {
+            "id": "meadow",
+            "name": "Meadow",
+            "opacity": 70,
+            "show": true,
+            "color": "#d9b86b"
+          },
+          {
+            "id": "water",
+            "name": "Stream and pond",
+            "opacity": 100,
+            "show": true,
+            "color": "#76a6ac"
+          }
+        ]
+      }
+    }
+  ]
+}
