@@ -1,0 +1,63 @@
+{
+  "slug": "evidence-checklist",
+  "event": "komorebi-evidence-change",
+  "targetId": "clues",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "checked": [],
+    "count": 0,
+    "total": 6,
+    "completeness": 0
+  },
+  "steps": [
+    {
+      "action": "check",
+      "selector": "input[aria-label=\"Date and time\"]",
+      "expect": {
+        "checked": [
+          "Date and time"
+        ],
+        "count": 1,
+        "total": 6,
+        "completeness": 17
+      }
+    },
+    {
+      "action": "check",
+      "selector": "input[aria-label=\"Uncertainty note\"]",
+      "expect": {
+        "checked": [
+          "Date and time",
+          "Uncertainty note"
+        ],
+        "count": 2,
+        "total": 6,
+        "completeness": 33
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": {
+        "checked": [
+          "Date and time"
+        ],
+        "count": 1,
+        "total": 6,
+        "completeness": 17
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "checked": [],
+        "count": 0,
+        "total": 6,
+        "completeness": 0
+      }
+    }
+  ]
+}
