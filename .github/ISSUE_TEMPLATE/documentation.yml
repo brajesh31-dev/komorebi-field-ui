@@ -1,0 +1,28 @@
+name: Documentation correction
+description: Improve actual source, model, access or availability guidance.
+title: "[Docs]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Existing document and source revision
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Inaccurate or missing claim and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed correction
+      description: Preserve twelve controls, source/art, clarify fictional model and live/local/distribution scope.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Actual source path, link or test evidence
+      description: No personal details or real observation records.
