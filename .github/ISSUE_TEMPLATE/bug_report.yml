@@ -1,0 +1,42 @@
+name: Existing chapter bug
+description: Report a real defect in an existing chapter or gallery.
+title: "[Bug]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Existing chapter and exact URL/path
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Source commit or Pages run
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Actual and expected model state
+      description: Include visual/readout behavior and reversal if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction with synthetic data
+      description: Browser/device, viewport, input, motion preference, local/embedded.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Non-sensitive verification or failure evidence
+      description: No real locations, personal notes, credentials, actual alarm/audio or private data.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Reporting boundary
+      options:
+        - label: I have omitted private data and am not exposing a vulnerability publicly.
+          required: true
