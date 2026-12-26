@@ -1,0 +1,132 @@
+{
+  "slug": "phenology-calendar",
+  "event": "komorebi-phenology-change",
+  "targetId": "phenology",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "selectedDate": "2026-03-12",
+    "records": [
+      {
+        "id": 1,
+        "date": "2026-03-12",
+        "plant": "Woodland violet",
+        "stage": "Bloom"
+      },
+      {
+        "id": 2,
+        "date": "2026-03-15",
+        "plant": "Wild cherry",
+        "stage": "Bud"
+      },
+      {
+        "id": 3,
+        "date": "2026-04-03",
+        "plant": "Woodland violet",
+        "stage": "Fruit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "#next",
+      "expect": {
+        "selectedDate": "2026-04-12",
+        "records": [
+          {
+            "id": 1,
+            "date": "2026-03-12",
+            "plant": "Woodland violet",
+            "stage": "Bloom"
+          },
+          {
+            "id": 2,
+            "date": "2026-03-15",
+            "plant": "Wild cherry",
+            "stage": "Bud"
+          },
+          {
+            "id": 3,
+            "date": "2026-04-03",
+            "plant": "Woodland violet",
+            "stage": "Fruit"
+          }
+        ]
+      }
+    },
+    {
+      "action": "fill",
+      "selector": "#plant",
+      "expect": null,
+      "value": "Fern sample"
+    },
+    {
+      "action": "select",
+      "selector": "#stage",
+      "expect": null,
+      "value": "Bud"
+    },
+    {
+      "action": "click",
+      "selector": "#form button[type=submit]",
+      "expect": {
+        "selectedDate": "2026-04-12",
+        "records": [
+          {
+            "id": 1,
+            "date": "2026-03-12",
+            "plant": "Woodland violet",
+            "stage": "Bloom"
+          },
+          {
+            "id": 2,
+            "date": "2026-03-15",
+            "plant": "Wild cherry",
+            "stage": "Bud"
+          },
+          {
+            "id": 3,
+            "date": "2026-04-03",
+            "plant": "Woodland violet",
+            "stage": "Fruit"
+          },
+          {
+            "id": 4,
+            "date": "2026-04-12",
+            "plant": "Fern sample",
+            "stage": "Bud"
+          }
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Remove Fern sample Bud\"]",
+      "expect": {
+        "selectedDate": "2026-04-12",
+        "records": [
+          {
+            "id": 1,
+            "date": "2026-03-12",
+            "plant": "Woodland violet",
+            "stage": "Bloom"
+          },
+          {
+            "id": 2,
+            "date": "2026-03-15",
+            "plant": "Wild cherry",
+            "stage": "Bud"
+          },
+          {
+            "id": 3,
+            "date": "2026-04-03",
+            "plant": "Woodland violet",
+            "stage": "Fruit"
+          }
+        ]
+      }
+    }
+  ]
+}
