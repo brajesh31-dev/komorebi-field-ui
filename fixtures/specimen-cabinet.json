@@ -1,0 +1,143 @@
+{
+  "slug": "specimen-cabinet",
+  "event": "komorebi-specimen-change",
+  "targetId": "archive",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "records": [
+      {
+        "id": 1,
+        "name": "Woodland violet",
+        "family": "Violet family",
+        "status": "Filed"
+      },
+      {
+        "id": 2,
+        "name": "Clover sample",
+        "family": "Pea family",
+        "status": "Filed"
+      },
+      {
+        "id": 3,
+        "name": "Fern frond",
+        "family": "Fern sample",
+        "status": "Pending"
+      },
+      {
+        "id": 4,
+        "name": "Wild cherry leaf",
+        "family": "Rose family",
+        "status": "Pending"
+      }
+    ],
+    "selected": {
+      "id": 1,
+      "name": "Woodland violet",
+      "family": "Violet family",
+      "status": "Filed"
+    }
+  },
+  "steps": [
+    {
+      "action": "fill",
+      "selector": "#query",
+      "expect": {
+        "records": [
+          {
+            "id": 1,
+            "name": "Woodland violet",
+            "family": "Violet family",
+            "status": "Filed"
+          },
+          {
+            "id": 2,
+            "name": "Clover sample",
+            "family": "Pea family",
+            "status": "Filed"
+          },
+          {
+            "id": 3,
+            "name": "Fern frond",
+            "family": "Fern sample",
+            "status": "Pending"
+          },
+          {
+            "id": 4,
+            "name": "Wild cherry leaf",
+            "family": "Rose family",
+            "status": "Pending"
+          }
+        ],
+        "selected": {
+          "id": 3,
+          "name": "Fern frond",
+          "family": "Fern sample",
+          "status": "Pending"
+        }
+      },
+      "value": "Fern"
+    },
+    {
+      "action": "click",
+      "selector": "#remove",
+      "expect": {
+        "records": [
+          {
+            "id": 1,
+            "name": "Woodland violet",
+            "family": "Violet family",
+            "status": "Filed"
+          },
+          {
+            "id": 2,
+            "name": "Clover sample",
+            "family": "Pea family",
+            "status": "Filed"
+          },
+          {
+            "id": 4,
+            "name": "Wild cherry leaf",
+            "family": "Rose family",
+            "status": "Pending"
+          }
+        ],
+        "selected": null
+      }
+    },
+    {
+      "action": "fill",
+      "selector": "#query",
+      "expect": {
+        "records": [
+          {
+            "id": 1,
+            "name": "Woodland violet",
+            "family": "Violet family",
+            "status": "Filed"
+          },
+          {
+            "id": 2,
+            "name": "Clover sample",
+            "family": "Pea family",
+            "status": "Filed"
+          },
+          {
+            "id": 4,
+            "name": "Wild cherry leaf",
+            "family": "Rose family",
+            "status": "Pending"
+          }
+        ],
+        "selected": {
+          "id": 2,
+          "name": "Clover sample",
+          "family": "Pea family",
+          "status": "Filed"
+        }
+      },
+      "value": ""
+    }
+  ]
+}
