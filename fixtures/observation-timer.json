@@ -1,0 +1,49 @@
+{
+  "slug": "observation-timer",
+  "event": "komorebi-timer-change",
+  "targetId": "watch",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": null,
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[data-seconds=\"15\"]",
+      "expect": {
+        "state": "ready",
+        "durationMs": 15000,
+        "remainingMs": 15000
+      }
+    },
+    {
+      "action": "fill",
+      "selector": "#duration",
+      "expect": {
+        "state": "ready",
+        "durationMs": 12000,
+        "remainingMs": 12000
+      },
+      "value": "12"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "state": "ready",
+        "durationMs": 12000,
+        "remainingMs": 12000
+      }
+    }
+  ],
+  "initialDom": [
+    {
+      "selector": "#remaining",
+      "value": "01:00"
+    },
+    {
+      "selector": "#state",
+      "text": "READY"
+    }
+  ]
+}
