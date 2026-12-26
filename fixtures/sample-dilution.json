@@ -1,0 +1,68 @@
+{
+  "slug": "sample-dilution",
+  "event": "komorebi-mixture-change",
+  "targetId": "wash",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "valid": true,
+    "startingStrength": 100,
+    "targetStrength": 20,
+    "volume": 250,
+    "stockVolume": 50.0,
+    "waterVolume": 200.0,
+    "unit": "mL"
+  },
+  "steps": [
+    {
+      "action": "fill",
+      "selector": "#target",
+      "expect": {
+        "valid": true,
+        "startingStrength": 100,
+        "targetStrength": 50,
+        "volume": 250,
+        "stockVolume": 125.0,
+        "waterVolume": 125.0,
+        "unit": "mL"
+      },
+      "value": "50"
+    },
+    {
+      "action": "fill",
+      "selector": "#stock",
+      "expect": {
+        "valid": false
+      },
+      "value": "10"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "valid": true,
+        "startingStrength": 100,
+        "targetStrength": 20,
+        "volume": 250,
+        "stockVolume": 50.0,
+        "waterVolume": 200.0,
+        "unit": "mL"
+      }
+    },
+    {
+      "action": "select",
+      "selector": "#unit",
+      "expect": {
+        "valid": true,
+        "startingStrength": 100,
+        "targetStrength": 20,
+        "volume": 0.25,
+        "stockVolume": 0.05,
+        "waterVolume": 0.2,
+        "unit": "L"
+      },
+      "value": "L"
+    }
+  ]
+}
